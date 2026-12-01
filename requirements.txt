@@ -1,9 +1,9 @@
-# Versions below are pinned to releases compatible with Python 3.10-3.12.
-# After a successful run on your machine, consider `pip freeze > requirements.lock.txt`.
-ultralytics==8.3.0
-torch>=2.2,<3
-tensorboard==2.18.0
-numpy==1.26.4
+# Проверено на Python 3.13.2 (Windows), CPU.
+ultralytics==8.4.224
+torch==2.15.0
+torchvision==0.29.2
+tensorboard==2.21.0
+numpy==2.5.5
 Pillow==10.4.0
 PyYAML==6.0.2
-pytest==8.3.3
+pytest==9.2.0

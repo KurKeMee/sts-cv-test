@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets / local config
+.env
+*.key
+
+# Large artifacts are never committed (processed data is rebuilt by prepare_dataset, see reports/manifest.sha256)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+runs/*
+!runs/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.engine
+*.cache

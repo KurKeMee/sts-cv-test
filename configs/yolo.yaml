@@ -1,0 +1,21 @@
+# Experiment config. CLI flags (--epochs, --device, --name, --seed) override these values.
+experiment:
+  name: yolo-baseline      # run folder: runs/<name>_<timestamp>_<git-sha>
+  seed: 42
+
+model: yolov8n.pt          # pretrained weights are downloaded by Ultralytics on first run
+
+train:                     # passed to ultralytics `model.train(...)`
+  epochs: 3
+  imgsz: 640
+  batch: 4
+  workers: 2
+  device: cpu              # "cpu", "0", "mps", ...
+  patience: 50
+  save_period: 1           # keep a checkpoint every epoch (in addition to last.pt / best.pt)
+  plots: true
+  deterministic: true
+
+predict_examples:          # prediction examples logged to TensorBoard after training
+  count: 4
+  conf: 0.25
